@@ -1,0 +1,5 @@
+sudo chmod 700 crear_usuario.sh
+sudo chmod 700 bloquear_usuario.sh
+sudo chmod 700 desbloquear_usuario.sh
+sudo chmod 700 eliminar_usuario.sh
+sudo chmod 755 listar_usuarios.sh
