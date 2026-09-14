@@ -1,0 +1,7 @@
+# /etc/cron.d/sgdm_backups
+# Ejecuta el respaldo diario del SGDM a las 02:00 hs,
+# como root (necesario para leer /etc/shadow).
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+0 2 * * *  root  /usr/local/bin/backup_sgdm.sh >> /var/log/sgdm_backups_cron.log 2>&1
